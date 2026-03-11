@@ -1,0 +1,1018 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Customer Centred Supplies | Medical & Hospital Equipment – Kenya</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet"/>
+  <style>
+    :root {
+      --navy:#0a1628;--teal:#0d7377;--teal-light:#14a8ae;
+      --gold:#c9a84c;--gold-light:#f0c96a;--cream:#f7f3ec;
+      --white:#fff;--gray-mid:#b0bec5;--text-dark:#0a1628;
+      --text-mid:#3d5068;--red:#e53e3e;--green:#16a34a;--mpesa:#00b140;
+    }
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth}
+    body{font-family:'DM Sans',sans-serif;background:var(--cream);color:var(--text-dark);overflow-x:hidden}
+    body::before{content:'';position:fixed;inset:0;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.03'/%3E%3C/svg%3E");pointer-events:none;z-index:0;opacity:.4}
+
+    /* HEADER */
+    header{position:fixed;top:0;left:0;right:0;z-index:1000;background:rgba(10,22,40,.97);backdrop-filter:blur(14px);border-bottom:1px solid rgba(201,168,76,.25);padding:0 5%;display:flex;align-items:center;justify-content:space-between;height:72px}
+    .logo{display:flex;align-items:center;gap:12px;text-decoration:none}
+    .logo-mark{width:42px;height:42px;background:linear-gradient(135deg,var(--teal),var(--teal-light));border-radius:10px;display:flex;align-items:center;justify-content:center;font-family:'Space Mono',monospace;font-weight:700;font-size:18px;color:#fff;position:relative;overflow:hidden}
+    .logo-mark::after{content:'+';font-size:28px;color:rgba(255,255,255,.2);position:absolute;right:-4px;bottom:-6px}
+    .logo-text{display:flex;flex-direction:column}
+    .logo-name{font-family:'Playfair Display',serif;font-weight:700;font-size:16px;color:#fff;line-height:1}
+    .logo-sub{font-size:10px;font-weight:500;letter-spacing:2px;color:var(--gold);text-transform:uppercase}
+    nav{display:flex;align-items:center;gap:22px}
+    nav a{color:var(--gray-mid);text-decoration:none;font-size:13px;font-weight:500;letter-spacing:.4px;transition:color .2s}
+    nav a:hover{color:var(--gold-light)}
+    .nav-inv{color:var(--gold-light)!important;border:1px solid rgba(201,168,76,.3);padding:8px 14px;border-radius:8px;font-size:12px!important}
+    .nav-inv:hover{background:rgba(201,168,76,.1)!important}
+    .nav-cta{background:linear-gradient(135deg,var(--teal),var(--teal-light));color:#fff!important;padding:10px 20px;border-radius:8px;font-weight:600!important;font-size:13px!important;transition:opacity .2s!important}
+    .nav-cta:hover{opacity:.88}
+    .hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:8px}
+    .hamburger span{width:24px;height:2px;background:#fff;border-radius:2px}
+    .mobile-menu{display:none;flex-direction:column;position:fixed;top:72px;left:0;right:0;z-index:999;background:rgba(10,22,40,.98);backdrop-filter:blur(14px);padding:24px 5%;gap:4px;border-bottom:1px solid rgba(255,255,255,.08)}
+    .mobile-menu.open{display:flex}
+    .mobile-menu a{color:rgba(255,255,255,.7);text-decoration:none;padding:14px 0;font-size:16px;font-weight:500;border-bottom:1px solid rgba(255,255,255,.06)}
+
+    /* HERO */
+    .hero{min-height:100vh;background:var(--navy);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:100px 5% 60px;position:relative;overflow:hidden}
+    .hero-grid{position:absolute;inset:0;background-image:linear-gradient(rgba(13,115,119,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(13,115,119,.06) 1px,transparent 1px);background-size:60px 60px}
+    .hero-glow{position:absolute;width:700px;height:700px;background:radial-gradient(circle,rgba(13,115,119,.25) 0%,transparent 70%);top:50%;left:50%;transform:translate(-50%,-55%)}
+    .hero-badge{display:inline-flex;align-items:center;gap:8px;background:rgba(201,168,76,.12);border:1px solid rgba(201,168,76,.35);border-radius:100px;padding:7px 18px;font-size:12px;font-weight:600;letter-spacing:1.5px;color:var(--gold-light);text-transform:uppercase;margin-bottom:28px;position:relative;animation:fadeUp .6s ease both}
+    .hero-badge-dot{width:7px;height:7px;border-radius:50%;background:var(--gold);animation:pulse 2s infinite}
+    @keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.5;transform:scale(1.4)}}
+    @keyframes fadeUp{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}
+    .hero h1{font-family:'Playfair Display',serif;font-size:clamp(2.8rem,6vw,5.5rem);font-weight:900;color:#fff;line-height:1.08;max-width:900px;position:relative;animation:fadeUp .7s .1s ease both}
+    .hero h1 em{font-style:normal;background:linear-gradient(135deg,var(--teal-light),var(--gold-light));-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+    .hero p{max-width:580px;margin:24px auto 0;font-size:18px;line-height:1.75;color:rgba(255,255,255,.6);animation:fadeUp .7s .2s ease both}
+    .hero-actions{display:flex;gap:16px;margin-top:42px;flex-wrap:wrap;justify-content:center;animation:fadeUp .7s .3s ease both}
+    .btn-primary{background:linear-gradient(135deg,var(--teal),var(--teal-light));color:#fff;padding:16px 36px;border-radius:10px;font-weight:600;font-size:15px;text-decoration:none;transition:transform .2s,box-shadow .2s;box-shadow:0 8px 32px rgba(13,115,119,.45);display:inline-block}
+    .btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 40px rgba(13,115,119,.6)}
+    .btn-secondary{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.18);color:#fff;padding:16px 36px;border-radius:10px;font-weight:500;font-size:15px;text-decoration:none;display:inline-block}
+    .btn-secondary:hover{background:rgba(255,255,255,.1)}
+    .hero-stats{display:flex;gap:48px;margin-top:72px;flex-wrap:wrap;justify-content:center;border-top:1px solid rgba(255,255,255,.08);padding-top:40px;animation:fadeUp .7s .4s ease both}
+    .stat{text-align:center}
+    .stat-num{font-family:'Playfair Display',serif;font-size:2.4rem;font-weight:900;color:#fff;line-height:1}
+    .stat-num span{color:var(--gold-light)}
+    .stat-label{font-size:12px;letter-spacing:1.5px;font-weight:500;color:rgba(255,255,255,.4);text-transform:uppercase;margin-top:6px}
+
+    /* MARQUEE */
+    .marquee-wrap{background:var(--teal);padding:14px 0;overflow:hidden}
+    .marquee-track{display:flex;animation:marquee 28s linear infinite;white-space:nowrap}
+    .marquee-item{display:inline-flex;align-items:center;gap:12px;padding:0 28px;font-size:13px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:rgba(255,255,255,.85)}
+    .marquee-dot{width:5px;height:5px;border-radius:50%;background:var(--gold-light);flex-shrink:0}
+    @keyframes marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+    /* SECTIONS */
+    section{padding:100px 5%;position:relative}
+    .section-label{display:inline-block;font-family:'Space Mono',monospace;font-size:11px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--teal);margin-bottom:16px}
+    .section-title{font-family:'Playfair Display',serif;font-size:clamp(2rem,4vw,3.2rem);font-weight:900;line-height:1.15;color:var(--navy)}
+    .section-subtitle{font-size:17px;color:var(--text-mid);line-height:1.75;max-width:600px;margin-top:16px}
+
+    /* CATEGORIES */
+    .categories{background:var(--cream)}
+    .categories-header{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:56px;flex-wrap:wrap;gap:24px}
+    .categories-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:24px}
+    .cat-card{background:#fff;border-radius:18px;padding:36px 30px;border:1px solid rgba(10,22,40,.07);cursor:pointer;transition:transform .25s,box-shadow .25s;position:relative;overflow:hidden;text-decoration:none;color:inherit;display:block}
+    .cat-card::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--teal),var(--teal-light));opacity:0;transition:opacity .25s}
+    .cat-card:hover{transform:translateY(-5px);box-shadow:0 20px 56px rgba(10,22,40,.1)}
+    .cat-card:hover::before{opacity:1}
+    .cat-icon{width:56px;height:56px;background:linear-gradient(135deg,rgba(13,115,119,.1),rgba(20,168,174,.15));border-radius:14px;display:flex;align-items:center;justify-content:center;font-size:26px;margin-bottom:20px}
+    .cat-title{font-family:'Playfair Display',serif;font-size:1.25rem;font-weight:700;color:var(--navy);margin-bottom:10px}
+    .cat-desc{font-size:14px;color:var(--text-mid);line-height:1.7}
+    .cat-count{display:inline-block;margin-top:18px;font-family:'Space Mono',monospace;font-size:11px;color:var(--teal);font-weight:700;letter-spacing:1px}
+
+    /* PRODUCTS */
+    .products{background:var(--navy)}
+    .products .section-title{color:#fff}
+    .products .section-subtitle{color:rgba(255,255,255,.5)}
+    .products .section-label{color:var(--gold-light)}
+    .products-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:24px;margin-top:56px}
+    .product-card{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);border-radius:16px;overflow:hidden;transition:transform .25s,border-color .25s}
+    .product-card:hover{transform:translateY(-4px);border-color:rgba(13,115,119,.5)}
+    .product-img{height:190px;display:flex;align-items:center;justify-content:center;font-size:64px;background:linear-gradient(135deg,rgba(13,115,119,.15),rgba(10,22,40,.5));border-bottom:1px solid rgba(255,255,255,.06)}
+    .product-body{padding:22px 20px}
+    .product-tag{display:inline-block;background:rgba(13,115,119,.2);color:var(--teal-light);border-radius:100px;font-size:11px;font-weight:600;letter-spacing:1px;padding:4px 12px;text-transform:uppercase;margin-bottom:12px}
+    .product-name{font-family:'Playfair Display',serif;font-size:1.1rem;font-weight:700;color:#fff;line-height:1.3;margin-bottom:10px}
+    .product-desc{font-size:13px;color:rgba(255,255,255,.45);line-height:1.65}
+    .product-footer{display:flex;align-items:center;justify-content:space-between;margin-top:18px;padding-top:18px;border-top:1px solid rgba(255,255,255,.07)}
+    .product-price{font-family:'Space Mono',monospace;font-size:13px;color:var(--gold-light);font-weight:700}
+    .product-btn{background:rgba(13,115,119,.25);color:var(--teal-light);padding:8px 16px;border-radius:8px;font-size:12px;font-weight:600;cursor:pointer;transition:background .2s;border:none}
+    .product-btn:hover{background:var(--teal);color:#fff}
+
+    /* WHY US */
+    .why{background:#fff}
+    .why-grid{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center;margin-top:20px}
+    .why-card-main{background:var(--navy);border-radius:20px;padding:48px 40px;color:#fff;position:relative;overflow:hidden}
+    .why-card-main::before{content:'';position:absolute;inset:0;background:linear-gradient(135deg,rgba(13,115,119,.4),transparent 60%)}
+    .why-card-main h3{font-family:'Playfair Display',serif;font-size:1.8rem;font-weight:900;margin-bottom:16px;position:relative}
+    .why-card-main p{font-size:15px;color:rgba(255,255,255,.65);line-height:1.8;position:relative}
+    .why-badge-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:20px}
+    .why-mini{background:rgba(255,255,255,.06);border-radius:12px;padding:16px;text-align:center}
+    .why-mini-num{font-family:'Playfair Display',serif;font-size:1.6rem;font-weight:900;color:var(--gold-light)}
+    .why-mini-label{font-size:11px;color:rgba(255,255,255,.5);margin-top:4px}
+    .why-features{display:flex;flex-direction:column;gap:28px}
+    .feature-item{display:flex;gap:20px;align-items:flex-start}
+    .feature-icon{width:52px;height:52px;flex-shrink:0;background:linear-gradient(135deg,rgba(13,115,119,.12),rgba(20,168,174,.18));border-radius:14px;display:flex;align-items:center;justify-content:center;font-size:22px}
+    .feature-text h4{font-family:'Playfair Display',serif;font-size:1.05rem;font-weight:700;color:var(--navy);margin-bottom:6px}
+    .feature-text p{font-size:14px;color:var(--text-mid);line-height:1.7}
+
+    /* TESTIMONIALS */
+    .testimonials{background:var(--cream)}
+    .testi-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:24px;margin-top:56px}
+    .testi-card{background:#fff;border-radius:18px;padding:36px;border:1px solid rgba(10,22,40,.07)}
+    .testi-stars{color:var(--gold);font-size:16px;letter-spacing:2px;margin-bottom:18px}
+    .testi-quote{font-size:15px;color:var(--text-mid);line-height:1.8;margin-bottom:24px;font-style:italic}
+    .testi-author{display:flex;align-items:center;gap:14px}
+    .testi-avatar{width:46px;height:46px;border-radius:50%;background:linear-gradient(135deg,var(--teal),var(--teal-light));display:flex;align-items:center;justify-content:center;font-size:18px;font-weight:700;color:#fff;font-family:'Playfair Display',serif}
+    .testi-name{font-weight:600;font-size:14px;color:var(--navy)}
+    .testi-role{font-size:12px;color:var(--text-mid);margin-top:2px}
+
+    /* CONTACT */
+    .contact{background:var(--navy)}
+    .contact .section-title{color:#fff}
+    .contact .section-subtitle{color:rgba(255,255,255,.5)}
+    .contact .section-label{color:var(--gold-light)}
+    .contact-layout{display:grid;grid-template-columns:1fr 1.1fr;gap:60px;margin-top:60px}
+    .contact-info{display:flex;flex-direction:column;gap:28px}
+    .contact-item{display:flex;gap:18px;align-items:flex-start}
+    .contact-icon{width:48px;height:48px;flex-shrink:0;background:rgba(13,115,119,.2);border:1px solid rgba(13,115,119,.3);border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:20px}
+    .contact-item h4{font-weight:600;color:#fff;margin-bottom:4px}
+    .contact-item p,.contact-item a{font-size:14px;color:rgba(255,255,255,.5);text-decoration:none;line-height:1.6}
+    .contact-item a:hover{color:var(--teal-light)}
+    .contact-form{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);border-radius:20px;padding:40px}
+    .form-row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+    .form-group{display:flex;flex-direction:column;gap:8px;margin-bottom:16px}
+    .form-group label{font-size:12px;font-weight:600;letter-spacing:1px;text-transform:uppercase;color:rgba(255,255,255,.5)}
+    .form-group input,.form-group select,.form-group textarea{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:10px;padding:14px 16px;font-size:14px;color:#fff;font-family:'DM Sans',sans-serif;outline:none;transition:border-color .2s;width:100%}
+    .form-group input::placeholder,.form-group textarea::placeholder{color:rgba(255,255,255,.25)}
+    .form-group input:focus,.form-group select:focus,.form-group textarea:focus{border-color:var(--teal-light)}
+    .form-group select{appearance:none}
+    .form-group select option{background:var(--navy)}
+    .form-group textarea{resize:vertical;min-height:110px}
+    .form-submit{width:100%;background:linear-gradient(135deg,var(--teal),var(--teal-light));color:#fff;padding:16px;border-radius:10px;font-size:15px;font-weight:600;border:none;cursor:pointer;transition:opacity .2s;margin-top:8px}
+    .form-submit:hover{opacity:.88}
+
+    /* FOOTER */
+    footer{background:#060e1c;padding:60px 5% 30px;border-top:1px solid rgba(255,255,255,.06)}
+    .footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:48px;margin-bottom:48px}
+    .footer-brand p{font-size:14px;color:rgba(255,255,255,.4);line-height:1.8;margin-top:18px;max-width:280px}
+    .footer-col h5{font-size:12px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:rgba(255,255,255,.4);margin-bottom:18px}
+    .footer-col a{display:block;font-size:14px;color:rgba(255,255,255,.6);text-decoration:none;margin-bottom:10px;transition:color .2s}
+    .footer-col a:hover{color:var(--teal-light)}
+    .footer-bottom{display:flex;justify-content:space-between;align-items:center;padding-top:24px;border-top:1px solid rgba(255,255,255,.06);flex-wrap:wrap;gap:12px}
+    .footer-bottom p{font-size:13px;color:rgba(255,255,255,.3)}
+    .footer-social{display:flex;gap:12px}
+    .social-btn{width:36px;height:36px;border-radius:8px;background:rgba(255,255,255,.06);display:flex;align-items:center;justify-content:center;font-size:14px;text-decoration:none;transition:background .2s}
+    .social-btn:hover{background:var(--teal)}
+
+    /* WHATSAPP */
+    .whatsapp-float{position:fixed;bottom:28px;right:28px;z-index:999;width:58px;height:58px;border-radius:50%;background:#25d366;display:flex;align-items:center;justify-content:center;font-size:26px;text-decoration:none;box-shadow:0 8px 32px rgba(37,211,102,.45);transition:transform .2s;animation:floatIn 1s .8s ease both}
+    .whatsapp-float:hover{transform:scale(1.1)}
+    @keyframes floatIn{from{opacity:0;transform:scale(.5)}to{opacity:1;transform:scale(1)}}
+
+    /* TOAST */
+    .toast{position:fixed;bottom:30px;left:50%;transform:translateX(-50%) translateY(80px);background:var(--teal);color:#fff;padding:14px 28px;border-radius:100px;font-size:14px;font-weight:600;z-index:9000;transition:transform .3s;box-shadow:0 8px 32px rgba(13,115,119,.5);white-space:nowrap}
+    .toast.show{transform:translateX(-50%) translateY(0)}
+
+    /* QUOTE MODAL */
+    .modal-overlay{position:fixed;inset:0;z-index:2000;background:rgba(6,14,28,.85);backdrop-filter:blur(8px);display:flex;align-items:center;justify-content:center;padding:20px;opacity:0;pointer-events:none;transition:opacity .25s}
+    .modal-overlay.open{opacity:1;pointer-events:all}
+    .modal{background:var(--navy);border-radius:20px;padding:44px;max-width:520px;width:100%;border:1px solid rgba(255,255,255,.1);transform:translateY(20px);transition:transform .25s;position:relative}
+    .modal-overlay.open .modal{transform:translateY(0)}
+    .modal h3{font-family:'Playfair Display',serif;font-size:1.6rem;font-weight:900;color:#fff;margin-bottom:8px}
+    .modal p{font-size:14px;color:rgba(255,255,255,.5);margin-bottom:24px;line-height:1.7}
+    .modal-close{position:absolute;top:18px;right:20px;background:none;border:none;color:rgba(255,255,255,.4);font-size:22px;cursor:pointer;padding:6px;line-height:1}
+    .modal-close:hover{color:#fff}
+
+    /* SCROLL REVEAL */
+    .reveal{opacity:0;transform:translateY(30px);transition:opacity .7s ease,transform .7s ease}
+    .reveal.visible{opacity:1;transform:translateY(0)}
+
+    /* ══════════════════════════════════
+       INVOICE / RECEIPT TOOL
+    ══════════════════════════════════ */
+    .inv-overlay{position:fixed;inset:0;z-index:5000;background:rgba(4,10,20,.93);backdrop-filter:blur(12px);display:flex;align-items:flex-start;justify-content:center;padding:14px;overflow-y:auto;opacity:0;pointer-events:none;transition:opacity .3s}
+    .inv-overlay.open{opacity:1;pointer-events:all}
+    .inv-shell{background:#fff;border-radius:20px;width:100%;max-width:1060px;margin:auto;overflow:hidden;box-shadow:0 40px 120px rgba(0,0,0,.7);transform:translateY(30px);transition:transform .3s}
+    .inv-overlay.open .inv-shell{transform:translateY(0)}
+
+    .inv-topbar{background:var(--navy);padding:14px 20px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;border-bottom:3px solid var(--teal)}
+    .inv-topbar-left{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+    .inv-topbar h2{font-family:'Playfair Display',serif;font-size:1.1rem;color:#fff;font-weight:900;white-space:nowrap}
+    .inv-tabs{display:flex;gap:6px}
+    .itab{padding:7px 16px;border-radius:8px;font-size:12px;font-weight:700;cursor:pointer;border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.06);color:rgba(255,255,255,.65);transition:all .2s}
+    .itab.on{background:var(--teal);border-color:var(--teal);color:#fff}
+    .itab:hover:not(.on){background:rgba(255,255,255,.12)}
+    .inv-top-actions{display:flex;gap:7px;align-items:center;flex-wrap:wrap}
+    .ibtn{padding:8px 16px;border-radius:8px;font-size:12px;font-weight:700;cursor:pointer;border:none;transition:all .2s;display:flex;align-items:center;gap:5px;white-space:nowrap}
+    .ibtn-print{background:var(--gold);color:var(--navy)}
+    .ibtn-print:hover{background:var(--gold-light)}
+    .ibtn-close{background:rgba(255,255,255,.1);color:#fff}
+    .ibtn-close:hover{background:rgba(220,50,50,.6)}
+
+    .inv-body{display:flex;min-height:560px}
+    .inv-left{width:350px;flex-shrink:0;padding:20px;background:#f8fafc;border-right:1px solid #e2e8f0;overflow-y:auto;max-height:84vh}
+    .inv-right{flex:1;padding:20px;background:#eef2f7;overflow-y:auto;max-height:84vh}
+
+    .isec{font-size:10px;font-weight:800;letter-spacing:2px;text-transform:uppercase;color:var(--teal);margin:16px 0 9px;padding-bottom:6px;border-bottom:1px solid rgba(13,115,119,.18)}
+    .isec:first-child{margin-top:0}
+    .irow{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+    .ifield{display:flex;flex-direction:column;gap:4px;margin-bottom:9px}
+    .ifield label{font-size:10px;font-weight:700;letter-spacing:.5px;text-transform:uppercase;color:#64748b}
+    .ifield input,.ifield select,.ifield textarea{border:1px solid #cbd5e1;border-radius:7px;padding:8px 10px;font-size:13px;color:var(--text-dark);font-family:'DM Sans',sans-serif;outline:none;transition:border-color .2s;background:#fff;width:100%}
+    .ifield input:focus,.ifield select:focus,.ifield textarea:focus{border-color:var(--teal)}
+    .ifield textarea{resize:vertical;min-height:52px}
+    .ifield select{appearance:none}
+
+    .item-hdr{display:grid;grid-template-columns:3fr 1fr 1.2fr 52px 28px;gap:5px;margin-bottom:4px}
+    .item-hdr span{font-size:9px;font-weight:800;letter-spacing:1px;text-transform:uppercase;color:#94a3b8;padding:0 2px}
+    .item-row{display:grid;grid-template-columns:3fr 1fr 1.2fr 52px 28px;gap:5px;align-items:center;margin-bottom:6px}
+    .item-row input{border:1px solid #cbd5e1;border-radius:6px;padding:7px 7px;font-size:12px;font-family:'DM Sans',sans-serif;outline:none;transition:border-color .2s;background:#fff;width:100%}
+    .item-row input:focus{border-color:var(--teal)}
+    .item-amt{font-size:11px;font-weight:700;color:var(--navy);padding:0 2px;white-space:nowrap;text-align:right}
+    .item-del{background:none;border:none;color:#cbd5e1;font-size:15px;cursor:pointer;padding:3px;border-radius:5px;transition:all .2s;line-height:1}
+    .item-del:hover{color:var(--red);background:rgba(229,62,62,.08)}
+    .add-row-btn{width:100%;background:rgba(13,115,119,.07);border:1px dashed rgba(13,115,119,.3);color:var(--teal);padding:8px;border-radius:8px;font-size:12px;font-weight:700;cursor:pointer;transition:background .2s;margin-bottom:12px}
+    .add-row-btn:hover{background:rgba(13,115,119,.13)}
+
+    .itotals{background:#fff;border-radius:9px;padding:12px;border:1px solid #e2e8f0}
+    .itot-row{display:flex;justify-content:space-between;font-size:12px;padding:3px 0;color:#64748b}
+    .itot-row span:last-child{font-weight:600;color:var(--text-dark)}
+    .itot-row.grand{border-top:2px solid var(--navy);margin-top:7px;padding-top:9px;font-weight:800;font-size:14px;color:var(--navy)}
+    .itot-row.grand span{color:var(--navy)!important}
+
+    /* M-PESA */
+    .mpesa-box{background:linear-gradient(135deg,rgba(0,177,64,.09),rgba(0,177,64,.03));border:1.5px solid rgba(0,177,64,.25);border-radius:12px;padding:14px;margin-bottom:12px}
+    .mpesa-hdr{display:flex;align-items:center;gap:10px;margin-bottom:10px}
+    .mpesa-logo{width:34px;height:34px;background:var(--mpesa);border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:15px;font-weight:900;color:#fff;font-family:'Space Mono',monospace;flex-shrink:0}
+    .mpesa-title{font-size:13px;font-weight:800;color:var(--navy)}
+    .mpesa-sub{font-size:10px;color:#64748b;margin-top:1px}
+    .mpesa-toggle{display:flex;align-items:center;gap:8px;cursor:pointer;user-select:none;margin-bottom:8px}
+    .mpesa-toggle input{width:15px;height:15px;accent-color:var(--mpesa);cursor:pointer}
+    .mpesa-toggle span{font-size:12px;font-weight:600;color:var(--text-dark)}
+    .mpesa-fields{display:none}
+    .mpesa-fields.show{display:block}
+    .mpesa-badge{display:inline-flex;align-items:center;gap:5px;background:rgba(0,177,64,.1);border:1px solid rgba(0,177,64,.3);border-radius:5px;padding:4px 9px;font-size:10px;font-weight:700;color:var(--mpesa);margin-top:6px}
+
+    .igen-btn{width:100%;background:linear-gradient(135deg,var(--teal),var(--teal-light));color:#fff;padding:12px;border-radius:10px;font-size:14px;font-weight:700;border:none;cursor:pointer;margin-top:12px;transition:opacity .2s;letter-spacing:.4px}
+    .igen-btn:hover{opacity:.88}
+
+    /* PREVIEW */
+    .preview-label{font-size:10px;font-weight:800;letter-spacing:2px;text-transform:uppercase;color:#94a3b8;margin-bottom:12px;display:flex;align-items:center;gap:8px}
+    #docPreview{background:#fff;border-radius:12px;box-shadow:0 8px 40px rgba(0,0,0,.12);overflow:hidden;font-family:'DM Sans',sans-serif}
+
+    .doc-head{background:#0a1628;padding:26px 30px 22px;display:flex;justify-content:space-between;align-items:flex-start}
+    .doc-co-name{font-family:'Playfair Display',serif;font-size:1.25rem;font-weight:900;color:#fff}
+    .doc-co-sub{font-size:10px;color:#f0c96a;letter-spacing:2px;text-transform:uppercase;margin-top:3px}
+    .doc-co-addr{font-size:11px;color:rgba(255,255,255,.4);margin-top:8px;line-height:1.75}
+    .doc-type-block{text-align:right}
+    .doc-type{font-family:'Playfair Display',serif;font-size:2rem;font-weight:900;color:#f0c96a;line-height:1}
+    .doc-num{font-size:12px;color:rgba(255,255,255,.55);margin-top:5px}
+    .doc-date{font-size:11px;color:rgba(255,255,255,.4);margin-top:3px}
+    .doc-stripe{height:4px;background:linear-gradient(90deg,#0d7377,#14a8ae,#c9a84c)}
+    .doc-body{padding:22px 30px}
+    .doc-parties{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-bottom:22px}
+    .doc-party-lbl{font-size:9px;font-weight:800;letter-spacing:2px;text-transform:uppercase;color:#0d7377;margin-bottom:7px;padding-bottom:5px;border-bottom:1px solid rgba(13,115,119,.2)}
+    .doc-party-name{font-weight:700;font-size:14px;color:#0a1628;margin-bottom:3px}
+    .doc-party-detail{font-size:11px;color:#666;line-height:1.75}
+    .doc-table{width:100%;border-collapse:collapse;margin-bottom:16px}
+    .doc-table thead tr{background:#0a1628}
+    .doc-table th{padding:9px 11px;font-size:10px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:rgba(255,255,255,.8);text-align:left}
+    .doc-table th:last-child{text-align:right}
+    .doc-table tbody tr{border-bottom:1px solid #f0f0f0}
+    .doc-table tbody tr:nth-child(even){background:#f9fafb}
+    .doc-table td{padding:9px 11px;font-size:12px;color:#0a1628}
+    .doc-table td:last-child{text-align:right;font-weight:600}
+    .doc-table td.sn{color:#999;font-size:11px}
+    .doc-bot{display:flex;justify-content:space-between;align-items:flex-start;gap:20px;flex-wrap:wrap}
+
+    /* M-PESA BLOCK IN DOC */
+    .doc-mpesa{background:linear-gradient(135deg,rgba(0,177,64,.06),rgba(0,177,64,.02));border:1.5px solid rgba(0,177,64,.2);border-radius:10px;padding:14px 16px;margin-bottom:12px}
+    .doc-mpesa-hdr{display:flex;align-items:center;gap:8px;margin-bottom:9px}
+    .doc-mpesa-logo{width:26px;height:26px;background:#00b140;border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:10px;font-weight:900;color:#fff;font-family:'Space Mono',monospace;flex-shrink:0}
+    .doc-mpesa-title{font-size:12px;font-weight:800;color:#0a1628}
+    .doc-mpesa-row{display:flex;justify-content:space-between;font-size:11px;padding:3px 0;border-bottom:1px solid rgba(0,0,0,.05)}
+    .doc-mpesa-row span:first-child{color:#555}
+    .doc-mpesa-row span:last-child{font-weight:700;color:#0a1628}
+    .doc-mpesa-steps{background:rgba(0,177,64,.05);border-radius:7px;padding:10px;margin-top:9px;font-size:10px;color:#444;line-height:2.1}
+    .doc-mpesa-step-title{font-weight:800;color:#00b140;font-size:10px;letter-spacing:.5px;display:block;margin-bottom:2px}
+
+    .doc-notes-side{flex:1.3;min-width:180px}
+    .doc-notes-lbl{font-size:9px;font-weight:800;letter-spacing:2px;text-transform:uppercase;color:#0d7377;margin-bottom:6px}
+    .doc-notes-txt{font-size:11px;color:#666;line-height:1.75}
+    .doc-totals-side{min-width:200px}
+    .doc-tot-row{display:flex;justify-content:space-between;font-size:12px;padding:4px 0;color:#555}
+    .doc-tot-row span:last-child{font-weight:600;color:#0a1628}
+    .doc-tot-row.grand{border-top:2px solid #0a1628;margin-top:7px;padding-top:9px;font-weight:800;font-size:15px;color:#0a1628}
+    .doc-tot-row.grand span{color:#0a1628!important}
+    .doc-stamp{display:inline-block;border:3px solid;border-radius:7px;padding:5px 13px;font-size:12px;font-weight:800;letter-spacing:2px;text-transform:uppercase;transform:rotate(-12deg);opacity:.72;margin-top:14px;display:block;width:fit-content}
+    .stamp-paid{border-color:#16a34a;color:#16a34a}
+    .stamp-due{border-color:#dc2626;color:#dc2626}
+    .doc-foot{background:#f9fafb;border-top:1px solid #eee;padding:12px 30px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;font-size:10px;color:#aaa;letter-spacing:.5px;margin-top:18px}
+
+    /* RESPONSIVE */
+    @media(max-width:860px){
+      .inv-body{flex-direction:column}
+      .inv-left,.inv-right{width:100%;max-height:none}
+      nav{display:none}
+      .hamburger{display:flex}
+      .why-grid{grid-template-columns:1fr;gap:40px}
+      .contact-layout{grid-template-columns:1fr}
+      .footer-grid{grid-template-columns:1fr 1fr;gap:32px}
+    }
+    @media(max-width:560px){
+      .form-row,.irow{grid-template-columns:1fr}
+      .footer-grid{grid-template-columns:1fr}
+      .doc-parties{grid-template-columns:1fr}
+      .hero-stats{gap:24px}
+      .inv-topbar{flex-direction:column;align-items:flex-start}
+    }
+    @media print{
+      body>*{display:none!important}
+      #printFrame{position:fixed;inset:0;display:block!important;border:none;width:100vw;height:100vh}
+    }
+  </style>
+</head>
+<body>
+
+<iframe id="printFrame" style="display:none;position:fixed;inset:0;border:none;width:100%;height:100%"></iframe>
+<a class="whatsapp-float" href="https://wa.me/254700000000?text=Hello%20Customer%20Centred%20Supplies%2C%20I%20would%20like%20to%20make%20an%20enquiry." target="_blank">💬</a>
+<div class="toast" id="toast"></div>
+
+<!-- ═══ QUOTE MODAL ═══ -->
+<div class="modal-overlay" id="modalOverlay">
+  <div class="modal">
+    <button class="modal-close" onclick="closeModal()">✕</button>
+    <h3>Request a Quote</h3>
+    <p>Fill in your details and our team will get back to you within 24 hours with competitive pricing.</p>
+    <div class="form-group"><label>Full Name</label><input type="text" placeholder="Dr. Jane Mwangi" id="modalName"/></div>
+    <div class="form-group"><label>Hospital / Institution</label><input type="text" placeholder="Nairobi General Hospital" id="modalHospital"/></div>
+    <div class="form-group"><label>Phone / WhatsApp</label><input type="tel" placeholder="+254 700 000 000" id="modalPhone"/></div>
+    <div class="form-group"><label>Product of Interest</label><input type="text" placeholder="e.g. Surgical Gloves, ICU Beds..." id="modalProduct"/></div>
+    <button class="form-submit" onclick="submitModal()">Send Inquiry →</button>
+  </div>
+</div>
+
+<!-- ═══ INVOICE / RECEIPT TOOL ═══ -->
+<div class="inv-overlay" id="invOverlay">
+  <div class="inv-shell">
+    <div class="inv-topbar">
+      <div class="inv-topbar-left">
+        <div class="inv-tabs">
+          <button class="itab on" id="tabInv" onclick="switchTab('invoice')">🧾 Invoice</button>
+          <button class="itab" id="tabRec" onclick="switchTab('receipt')">✅ Receipt</button>
+        </div>
+        <h2 id="toolTitle">Invoice Generator</h2>
+      </div>
+      <div class="inv-top-actions">
+        <button class="ibtn ibtn-print" onclick="printDoc()">🖨️ Print / Save PDF</button>
+        <button class="ibtn ibtn-close" onclick="closeInv()">✕ Close</button>
+      </div>
+    </div>
+
+    <div class="inv-body">
+      <!-- LEFT PANEL: FORM -->
+      <div class="inv-left">
+        <div class="isec">Document Details</div>
+        <div class="irow">
+          <div class="ifield"><label id="docNumLbl">Invoice #</label><input type="text" id="docNum" placeholder="INV-001" oninput="liveRender()"/></div>
+          <div class="ifield"><label>Date</label><input type="date" id="docDate" onchange="liveRender()"/></div>
+        </div>
+        <div class="irow">
+          <div class="ifield"><label id="dueDateLbl">Due Date</label><input type="date" id="dueDate" onchange="liveRender()"/></div>
+          <div class="ifield"><label>Status</label>
+            <select id="docStatus" onchange="liveRender()">
+              <option value="due">Unpaid / Due</option>
+              <option value="paid">Paid</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="isec">Bill To (Client)</div>
+        <div class="ifield"><label>Name / Hospital</label><input type="text" id="clientName" placeholder="Kenyatta National Hospital" oninput="liveRender()"/></div>
+        <div class="irow">
+          <div class="ifield"><label>Contact Person</label><input type="text" id="clientContact" placeholder="Dr. Sarah Ouma" oninput="liveRender()"/></div>
+          <div class="ifield"><label>Phone</label><input type="text" id="clientPhone" placeholder="+254 7XX XXX XXX" oninput="liveRender()"/></div>
+        </div>
+        <div class="ifield"><label>Email</label><input type="email" id="clientEmail" placeholder="procurement@hospital.co.ke" oninput="liveRender()"/></div>
+        <div class="ifield"><label>Address</label><textarea id="clientAddr" placeholder="P.O. Box 20723, Nairobi, Kenya" oninput="liveRender()"></textarea></div>
+
+        <div class="isec">Items / Products</div>
+        <div class="item-hdr"><span>Description</span><span>Qty</span><span>Unit (KES)</span><span style="text-align:right">Total</span><span></span></div>
+        <div id="itemsWrap"></div>
+        <button class="add-row-btn" onclick="addItem()">+ Add Item / Product</button>
+
+        <div class="isec">Totals</div>
+        <div class="irow">
+          <div class="ifield"><label>Discount %</label><input type="number" id="discPct" value="0" min="0" max="100" oninput="liveRender()"/></div>
+          <div class="ifield"><label>VAT / Tax %</label><input type="number" id="vatPct" value="16" min="0" max="100" oninput="liveRender()"/></div>
+        </div>
+        <div class="itotals" id="totalsBox">
+          <div class="itot-row"><span>Subtotal</span><span id="tSub">KES 0.00</span></div>
+          <div class="itot-row"><span>Discount</span><span id="tDisc">KES 0.00</span></div>
+          <div class="itot-row"><span id="tVatLbl">VAT (16%)</span><span id="tVat">KES 0.00</span></div>
+          <div class="itot-row grand"><span>TOTAL</span><span id="tTotal">KES 0.00</span></div>
+        </div>
+
+        <div class="isec">🟢 M-Pesa Payment Details</div>
+        <div class="mpesa-box">
+          <div class="mpesa-hdr">
+            <div class="mpesa-logo">M</div>
+            <div><div class="mpesa-title">Lipa na M-Pesa</div><div class="mpesa-sub">Include M-Pesa prompt on the document</div></div>
+          </div>
+          <label class="mpesa-toggle">
+            <input type="checkbox" id="mpesaEnabled" onchange="toggleMpesa()"/>
+            <span>Show M-Pesa payment instructions</span>
+          </label>
+          <div class="mpesa-fields" id="mpesaFields">
+            <div class="irow">
+              <div class="ifield"><label>Payment Type</label>
+                <select id="mpesaType" onchange="liveRender()">
+                  <option value="paybill">Paybill Number</option>
+                  <option value="till">Buy Goods (Till No.)</option>
+                  <option value="sendmoney">Send Money (Phone)</option>
+                </select>
+              </div>
+              <div class="ifield"><label id="mpesaNumLbl">Paybill Number</label><input type="text" id="mpesaNum" placeholder="522522" oninput="liveRender()"/></div>
+            </div>
+            <div class="irow">
+              <div class="ifield"><label>Account Name</label><input type="text" id="mpesaAccName" placeholder="Customer Centred Supplies" oninput="liveRender()"/></div>
+              <div class="ifield"><label id="mpesaRefLbl">Account / Reference</label><input type="text" id="mpesaRef" placeholder="INV-001" oninput="liveRender()"/></div>
+            </div>
+            <div class="mpesa-badge">✓ M-Pesa prompt will appear on the printed document</div>
+          </div>
+        </div>
+
+        <div class="ifield"><label>Notes / Payment Terms</label><textarea id="docNotes" oninput="liveRender()" placeholder="Thank you for your business. Payment due within 30 days."></textarea></div>
+        <button class="igen-btn" onclick="liveRender();showToast('✓ Preview updated!')">🔄 Refresh Preview</button>
+      </div>
+
+      <!-- RIGHT PANEL: PREVIEW -->
+      <div class="inv-right">
+        <div class="preview-label">📄 Live Document Preview — <span id="prevTypeLbl">Invoice</span></div>
+        <div id="docPreview"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#categories" onclick="document.getElementById('mobileMenu').classList.remove('open')">Categories</a>
+  <a href="#products" onclick="document.getElementById('mobileMenu').classList.remove('open')">Products</a>
+  <a href="#about" onclick="document.getElementById('mobileMenu').classList.remove('open')">Why Us</a>
+  <a href="#testimonials" onclick="document.getElementById('mobileMenu').classList.remove('open')">Testimonials</a>
+  <a href="#contact" onclick="document.getElementById('mobileMenu').classList.remove('open')">Contact</a>
+  <a href="#" onclick="openInv();document.getElementById('mobileMenu').classList.remove('open');return false" style="color:var(--gold-light)">🧾 Invoice / Receipt Generator</a>
+</div>
+
+<!-- HEADER -->
+<header>
+  <a class="logo" href="#">
+    <div class="logo-mark">C</div>
+    <div class="logo-text"><span class="logo-name">Customer Centred</span><span class="logo-sub">Supplies · Kenya</span></div>
+  </a>
+  <nav>
+    <a href="#categories">Categories</a>
+    <a href="#products">Products</a>
+    <a href="#about">Why Us</a>
+    <a href="#testimonials">Testimonials</a>
+    <a href="#contact">Contact</a>
+    <a href="#" onclick="openInv();return false" class="nav-inv">🧾 Invoice / Receipt</a>
+    <a href="#contact" class="nav-cta">Get a Quote</a>
+  </nav>
+  <div class="hamburger" onclick="toggleMenu()"><span></span><span></span><span></span></div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-grid"></div>
+  <div class="hero-glow"></div>
+  <div class="hero-badge"><span class="hero-badge-dot"></span>Kenya's Trusted Medical Supply Partner</div>
+  <h1>Your <em>One-Stop Shop</em><br/>for Hospital Equipment<br/>&amp; Medical Consumables</h1>
+  <p>From surgical consumables to advanced ICU equipment — we deliver quality, certified medical supplies to hospitals and clinics across Kenya and East Africa.</p>
+  <div class="hero-actions">
+    <a href="#products" class="btn-primary">Browse Products →</a>
+    <a href="#contact" class="btn-secondary">Request a Quote</a>
+  </div>
+  <div class="hero-stats">
+    <div class="stat"><div class="stat-num">500<span>+</span></div><div class="stat-label">Products in Stock</div></div>
+    <div class="stat"><div class="stat-num">200<span>+</span></div><div class="stat-label">Hospitals Served</div></div>
+    <div class="stat"><div class="stat-num">15<span>+</span></div><div class="stat-label">Years Experience</div></div>
+    <div class="stat"><div class="stat-num">48<span>hr</span></div><div class="stat-label">Kenya Delivery</div></div>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee-wrap">
+  <div class="marquee-track">
+    <span class="marquee-item"><span class="marquee-dot"></span>Surgical Gloves</span>
+    <span class="marquee-item"><span class="marquee-dot"></span>ICU Equipment</span>
+    <span class="marquee-item"><span class="marquee-dot"></span>Oxygen Concentrators</span>
+    <span class="marquee-item"><span class="marquee-dot"></span>Hospital Beds</span>
+    <span class="marquee-item"><span class="marquee-dot"></span>Diagnostic Equipment</span>
+    <span class="marquee-item"><span class="marquee-dot"></span>IV Cannulas</span>
+    <span class="marquee-item"><span class="marquee-dot"></span>Sterilization Equipment</span>
+    <span class="marquee-item"><span class="marquee-dot"></span>Wheelchairs</span>
+    <span class="marquee-item"><span class="marquee-dot"></span>ECG Machines</span>
+    <span class="marquee-item"><span class="marquee-dot"></span>PPE &amp; Safety</span>
+    <span class="marquee-item"><span class="marquee-dot"></span>Surgical Instruments</span>
+    <span class="marquee-item"><span class="marquee-dot"></span>Patient Monitors</span>
+    <span class="marquee-item"><span class="marquee-dot"></span>Surgical Gloves</span>
+    <span class="marquee-item"><span class="marquee-dot"></span>ICU Equipment</span>
+    <span class="marquee-item"><span class="marquee-dot"></span>Oxygen Concentrators</span>
+    <span class="marquee-item"><span class="marquee-dot"></span>Hospital Beds</span>
+    <span class="marquee-item"><span class="marquee-dot"></span>Diagnostic Equipment</span>
+    <span class="marquee-item"><span class="marquee-dot"></span>IV Cannulas</span>
+    <span class="marquee-item"><span class="marquee-dot"></span>Sterilization Equipment</span>
+    <span class="marquee-item"><span class="marquee-dot"></span>Wheelchairs</span>
+    <span class="marquee-item"><span class="marquee-dot"></span>ECG Machines</span>
+    <span class="marquee-item"><span class="marquee-dot"></span>PPE &amp; Safety</span>
+    <span class="marquee-item"><span class="marquee-dot"></span>Surgical Instruments</span>
+    <span class="marquee-item"><span class="marquee-dot"></span>Patient Monitors</span>
+  </div>
+</div>
+
+<!-- CATEGORIES -->
+<section class="categories" id="categories">
+  <div class="categories-header reveal">
+    <div><span class="section-label">// Product Lines</span><h2 class="section-title">Everything Your<br/>Facility Needs</h2></div>
+    <p class="section-subtitle">Stocked, certified, and ready for delivery across Kenya and East Africa.</p>
+  </div>
+  <div class="categories-grid">
+    <a class="cat-card reveal" href="#products"><div class="cat-icon">🩺</div><div class="cat-title">Medical Consumables</div><div class="cat-desc">Gloves, syringes, IV lines, catheters, wound dressings, masks, and all single-use clinical supplies.</div><span class="cat-count">120+ ITEMS →</span></a>
+    <a class="cat-card reveal" href="#products"><div class="cat-icon">🏥</div><div class="cat-title">ICU &amp; Critical Care</div><div class="cat-desc">Ventilators, patient monitors, infusion pumps, defibrillators, and full ICU setups.</div><span class="cat-count">85+ ITEMS →</span></a>
+    <a class="cat-card reveal" href="#products"><div class="cat-icon">🔬</div><div class="cat-title">Diagnostic Equipment</div><div class="cat-desc">Ultrasound machines, ECG systems, X-ray, lab analysers, and point-of-care devices.</div><span class="cat-count">60+ ITEMS →</span></a>
+    <a class="cat-card reveal" href="#products"><div class="cat-icon">⚕️</div><div class="cat-title">Surgical Equipment</div><div class="cat-desc">Operating tables, surgical lights, electrosurgical units, endoscopes, and instrument sets.</div><span class="cat-count">75+ ITEMS →</span></a>
+    <a class="cat-card reveal" href="#products"><div class="cat-icon">🛏️</div><div class="cat-title">Hospital Furniture</div><div class="cat-desc">Electric and manual hospital beds, trolleys, stretchers, bedside tables, and ward furniture.</div><span class="cat-count">50+ ITEMS →</span></a>
+    <a class="cat-card reveal" href="#products"><div class="cat-icon">🦺</div><div class="cat-title">PPE &amp; Sterilization</div><div class="cat-desc">Full PPE kits, autoclaves, UV sterilizers, disinfectants, and infection control solutions.</div><span class="cat-count">90+ ITEMS →</span></a>
+  </div>
+</section>
+
+<!-- PRODUCTS -->
+<section class="products" id="products">
+  <span class="section-label">// Featured Products</span>
+  <h2 class="section-title">Top-Selling Medical Supplies</h2>
+  <p class="section-subtitle">All products are CE/ISO certified and sourced from globally accredited manufacturers.</p>
+  <div class="products-grid">
+    <div class="product-card reveal"><div class="product-img">🧤</div><div class="product-body"><span class="product-tag">Consumables</span><div class="product-name">Nitrile Examination Gloves</div><div class="product-desc">Powder-free, high-barrier nitrile gloves. S/M/L/XL. Box of 100. CE certified.</div><div class="product-footer"><span class="product-price">KES 850 / box</span><button class="product-btn" onclick="openModal('Nitrile Examination Gloves')">Enquire</button></div></div></div>
+    <div class="product-card reveal"><div class="product-img">💊</div><div class="product-body"><span class="product-tag">ICU &amp; Critical Care</span><div class="product-name">Infusion Pump – Dual Channel</div><div class="product-desc">Volumetric infusion pump with dual channel, touchscreen display, and anti-free-flow protection.</div><div class="product-footer"><span class="product-price">KES 95,000</span><button class="product-btn" onclick="openModal('Infusion Pump')">Enquire</button></div></div></div>
+    <div class="product-card reveal"><div class="product-img">❤️</div><div class="product-body"><span class="product-tag">Diagnostics</span><div class="product-name">12-Lead ECG Machine</div><div class="product-desc">Portable 12-lead ECG with thermal printer, colour LCD, auto-interpretation and USB export.</div><div class="product-footer"><span class="product-price">KES 185,000</span><button class="product-btn" onclick="openModal('12-Lead ECG Machine')">Enquire</button></div></div></div>
+    <div class="product-card reveal"><div class="product-img">🫁</div><div class="product-body"><span class="product-tag">ICU &amp; Critical Care</span><div class="product-name">Oxygen Concentrator 10L</div><div class="product-desc">Medical-grade 10L/min oxygen concentrator with continuous flow and alarm system.</div><div class="product-footer"><span class="product-price">KES 78,000</span><button class="product-btn" onclick="openModal('Oxygen Concentrator 10L')">Enquire</button></div></div></div>
+    <div class="product-card reveal"><div class="product-img">🔦</div><div class="product-body"><span class="product-tag">Surgical</span><div class="product-name">LED Surgical Shadowless Light</div><div class="product-desc">Single dome LED surgical light, 160,000 lux intensity, colour temperature 4300K, ceiling mount.</div><div class="product-footer"><span class="product-price">KES 320,000</span><button class="product-btn" onclick="openModal('LED Surgical Light')">Enquire</button></div></div></div>
+    <div class="product-card reveal"><div class="product-img">🛏️</div><div class="product-body"><span class="product-tag">Hospital Furniture</span><div class="product-name">Electric 3-Function Hospital Bed</div><div class="product-desc">Semi-Fowler, Trendelenburg, knee-break positions, stainless steel frame, IV pole included.</div><div class="product-footer"><span class="product-price">KES 145,000</span><button class="product-btn" onclick="openModal('Electric Hospital Bed')">Enquire</button></div></div></div>
+    <div class="product-card reveal"><div class="product-img">💉</div><div class="product-body"><span class="product-tag">Consumables</span><div class="product-name">IV Cannula with Port (Box/100)</div><div class="product-desc">Safety IV cannula with injection port, 14G–24G. Sterile, single use, latex-free.</div><div class="product-footer"><span class="product-price">KES 2,800 / box</span><button class="product-btn" onclick="openModal('IV Cannula with Port')">Enquire</button></div></div></div>
+    <div class="product-card reveal"><div class="product-img">🩻</div><div class="product-body"><span class="product-tag">Diagnostics</span><div class="product-name">Portable Ultrasound Scanner</div><div class="product-desc">Colour Doppler portable ultrasound, 15" LED display, convex &amp; linear probes, WiFi enabled.</div><div class="product-footer"><span class="product-price">KES 580,000</span><button class="product-btn" onclick="openModal('Portable Ultrasound Scanner')">Enquire</button></div></div></div>
+  </div>
+  <div style="text-align:center;margin-top:48px"><a href="#contact" class="btn-primary">View Full Catalogue →</a></div>
+</section>
+
+<!-- WHY US -->
+<section class="why" id="about">
+  <div class="why-grid">
+    <div class="why-visual reveal">
+      <div class="why-card-main">
+        <h3>Committed to Quality Healthcare Delivery in Kenya</h3>
+        <p>Customer Centred Supplies is a Nairobi-based medical supply company dedicated to ensuring every healthcare facility — from county hospitals to private clinics — has access to quality, affordable, and reliable medical equipment and consumables.</p>
+        <div class="why-badge-grid">
+          <div class="why-mini"><div class="why-mini-num">ISO</div><div class="why-mini-label">Certified Products</div></div>
+          <div class="why-mini"><div class="why-mini-num">KEBS</div><div class="why-mini-label">Kenya Approved</div></div>
+          <div class="why-mini"><div class="why-mini-num">48h</div><div class="why-mini-label">Kenya Delivery</div></div>
+          <div class="why-mini"><div class="why-mini-num">24/7</div><div class="why-mini-label">Support</div></div>
+        </div>
+      </div>
+    </div>
+    <div class="why-features reveal">
+      <span class="section-label">// Why Choose Us</span>
+      <h2 class="section-title" style="margin-bottom:36px">The Difference We<br/>Make Every Day</h2>
+      <div class="feature-item"><div class="feature-icon">✅</div><div class="feature-text"><h4>100% Certified &amp; Authentic Products</h4><p>Every item carries valid CE, ISO, and KEBS certification. We work only with globally accredited manufacturers.</p></div></div>
+      <div class="feature-item"><div class="feature-icon">🚚</div><div class="feature-text"><h4>Nationwide Delivery within 48 Hours</h4><p>From Nairobi to Kisumu, Mombasa to Eldoret — we deliver reliably to all 47 counties across Kenya.</p></div></div>
+      <div class="feature-item"><div class="feature-icon">💰</div><div class="feature-text"><h4>Competitive Pricing &amp; Bulk Discounts</h4><p>Transparent pricing with special volume discounts for hospitals, NGOs, and government institutions.</p></div></div>
+      <div class="feature-item"><div class="feature-icon">🛠️</div><div class="feature-text"><h4>After-Sales Service &amp; Maintenance</h4><p>Our technical team provides installation, training, and ongoing maintenance for all equipment purchased.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials" id="testimonials">
+  <div style="text-align:center" class="reveal">
+    <span class="section-label">// Client Testimonials</span>
+    <h2 class="section-title">Trusted by Healthcare Professionals Across Kenya</h2>
+  </div>
+  <div class="testi-grid">
+    <div class="testi-card reveal"><div class="testi-stars">★★★★★</div><p class="testi-quote">"Customer Centred Supplies delivered our full ICU equipment setup within 3 days. The quality is exceptional and pricing was the best we found in the market."</p><div class="testi-author"><div class="testi-avatar">D</div><div><div class="testi-name">Dr. David Ochieng</div><div class="testi-role">Medical Director, Lake Victoria Hospital</div></div></div></div>
+    <div class="testi-card reveal"><div class="testi-stars">★★★★★</div><p class="testi-quote">"We've been sourcing all our surgical consumables from CCS for over 4 years. Reliable, responsive, and the after-sales support is truly outstanding."</p><div class="testi-author"><div class="testi-avatar">N</div><div><div class="testi-name">Nurse Nancy Wanjiru</div><div class="testi-role">Head of Procurement, Aga Khan Hospital</div></div></div></div>
+    <div class="testi-card reveal"><div class="testi-stars">★★★★★</div><p class="testi-quote">"Their catalogue is comprehensive and the team understands our budget constraints. They helped us equip our new maternity wing at a fraction of expected cost."</p><div class="testi-author"><div class="testi-avatar">P</div><div><div class="testi-name">Dr. Peter Kamau</div><div class="testi-role">CEO, MedCare Clinics Kenya</div></div></div></div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <span class="section-label">// Get in Touch</span>
+  <h2 class="section-title">Ready to Equip Your Facility?</h2>
+  <p class="section-subtitle">Contact our expert team for quotes, product advice, bulk orders, or custom procurement solutions.</p>
+  <div class="contact-layout">
+    <div class="contact-info reveal">
+      <div class="contact-item"><div class="contact-icon">📍</div><div><h4>Our Address</h4><p>Westlands Commercial Centre, 3rd Floor<br/>Westlands, Nairobi, Kenya</p></div></div>
+      <div class="contact-item"><div class="contact-icon">📞</div><div><h4>Phone / WhatsApp</h4><a href="tel:+254700000000">+254 700 000 000</a><br/><a href="tel:+254720000000">+254 720 000 000</a></div></div>
+      <div class="contact-item"><div class="contact-icon">✉️</div><div><h4>Email Us</h4><a href="mailto:info@customercentredsupplies.co.ke">info@customercentredsupplies.co.ke</a><br/><a href="mailto:sales@customercentredsupplies.co.ke">sales@customercentredsupplies.co.ke</a></div></div>
+      <div class="contact-item"><div class="contact-icon">🕐</div><div><h4>Working Hours</h4><p>Mon – Fri: 8:00 AM – 6:00 PM<br/>Saturday: 9:00 AM – 2:00 PM</p></div></div>
+      <div style="padding:24px;background:rgba(201,168,76,.08);border:1px solid rgba(201,168,76,.2);border-radius:14px"><p style="color:var(--gold-light);font-weight:600;margin-bottom:8px">🌍 We Serve All 47 Counties</p><p style="color:rgba(255,255,255,.5);font-size:14px;line-height:1.7">Same-day delivery within Nairobi. 48-hour delivery to major towns. Emergency procurement available.</p></div>
+    </div>
+    <div class="contact-form reveal">
+      <div class="form-row">
+        <div class="form-group"><label>First Name</label><input type="text" placeholder="John" id="fname"/></div>
+        <div class="form-group"><label>Last Name</label><input type="text" placeholder="Maina" id="lname"/></div>
+      </div>
+      <div class="form-group"><label>Email Address</label><input type="email" placeholder="john@hospital.co.ke" id="email"/></div>
+      <div class="form-group"><label>Phone / WhatsApp</label><input type="tel" placeholder="+254 700 000 000" id="phone"/></div>
+      <div class="form-group"><label>Institution / Company</label><input type="text" placeholder="Kenyatta National Hospital" id="institution"/></div>
+      <div class="form-group"><label>Enquiry Type</label>
+        <select id="enquiryType">
+          <option value="">Select enquiry type</option>
+          <option>Product Quote / Pricing</option>
+          <option>Bulk Order</option>
+          <option>Equipment Maintenance</option>
+          <option>Product Catalogue Request</option>
+          <option>Partnership / Distribution</option>
+          <option>General Inquiry</option>
+        </select>
+      </div>
+      <div class="form-group"><label>Message</label><textarea placeholder="Tell us about the products you need, quantities, and any special requirements..." id="message"></textarea></div>
+      <button class="form-submit" onclick="submitForm()">Send Message →</button>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <a class="logo" href="#" style="display:inline-flex">
+        <div class="logo-mark">C</div>
+        <div class="logo-text"><span class="logo-name">Customer Centred</span><span class="logo-sub">Supplies · Kenya</span></div>
+      </a>
+      <p>Kenya's trusted one-stop shop for hospital equipment and medical consumables. Serving healthcare facilities across East Africa since 2009.</p>
+    </div>
+    <div class="footer-col"><h5>Products</h5><a href="#products">Medical Consumables</a><a href="#products">ICU &amp; Critical Care</a><a href="#products">Diagnostic Equipment</a><a href="#products">Surgical Equipment</a><a href="#products">Hospital Furniture</a><a href="#products">PPE &amp; Sterilization</a></div>
+    <div class="footer-col"><h5>Company</h5><a href="#about">About Us</a><a href="#testimonials">Testimonials</a><a href="#contact">Contact</a><a href="#contact">Get a Quote</a><a href="#" onclick="openInv();return false">🧾 Invoice Tool</a></div>
+    <div class="footer-col"><h5>Certifications</h5><a href="#">ISO 13485 Compliant</a><a href="#">CE Certified Products</a><a href="#">KEBS Approved</a><a href="#">PPB Registered</a><a href="#">FDA Listed Brands</a></div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2024 Customer Centred Supplies Ltd. Nairobi, Kenya. All rights reserved.</p>
+    <div class="footer-social">
+      <a class="social-btn" href="https://wa.me/254700000000" target="_blank">💬</a>
+      <a class="social-btn" href="mailto:info@customercentredsupplies.co.ke">✉️</a>
+      <a class="social-btn" href="tel:+254700000000">📞</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+/* ══ HELPERS ══ */
+const $=id=>document.getElementById(id);
+const v=id=>($( id)||{}).value||'';
+function fmt(n){return Number(n).toLocaleString('en-KE',{minimumFractionDigits:2,maximumFractionDigits:2})}
+function esc(s){return(s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')}
+function fmtDate(d){if(!d)return'';const[y,m,dy]=d.split('-');const mn=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];return`${dy} ${mn[parseInt(m)-1]} ${y}`}
+
+/* ══ TOAST ══ */
+function showToast(msg){const t=$('toast');t.textContent=msg;t.classList.add('show');setTimeout(()=>t.classList.remove('show'),3000)}
+
+/* ══ NAV ══ */
+function toggleMenu(){$('mobileMenu').classList.toggle('open')}
+window.addEventListener('scroll',()=>{document.querySelector('header').style.boxShadow=scrollY>40?'0 4px 40px rgba(0,0,0,.4)':'none'});
+
+/* ══ SCROLL REVEAL ══ */
+const ro=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('visible')}),{threshold:.1,rootMargin:'0px 0px -40px 0px'});
+document.querySelectorAll('.reveal').forEach((el,i)=>{el.style.transitionDelay=(i%4)*.08+'s';ro.observe(el)});
+
+/* ══ QUOTE MODAL ══ */
+function openModal(p){$('modalProduct').value=p||'';$('modalOverlay').classList.add('open')}
+function closeModal(){$('modalOverlay').classList.remove('open')}
+$('modalOverlay').addEventListener('click',e=>{if(e.target===e.currentTarget)closeModal()});
+function submitModal(){
+  if(!v('modalName')||!v('modalPhone')){showToast('⚠️ Please fill in name and phone.');return}
+  closeModal();showToast('✓ Quote request sent! We\'ll contact you shortly.');
+  ['modalName','modalHospital','modalPhone','modalProduct'].forEach(id=>$(id).value='');
+}
+
+/* ══ CONTACT FORM ══ */
+function submitForm(){
+  if(!v('fname')||!v('email')){showToast('⚠️ Please fill in name and email.');return}
+  showToast('✓ Message received! We\'ll be in touch within 24 hours.');
+  ['fname','lname','email','phone','institution','message'].forEach(id=>$(id).value='');
+  $('enquiryType').value='';
+}
+
+/* ══════════════════════════════════════
+   INVOICE / RECEIPT TOOL
+══════════════════════════════════════ */
+let currentTab='invoice';
+let items=[];
+let ic=0;
+
+function openInv(){
+  $('invOverlay').classList.add('open');
+  document.body.style.overflow='hidden';
+  const today=new Date().toISOString().split('T')[0];
+  if(!v('docDate')){
+    $('docDate').value=today;
+    const due=new Date();due.setDate(due.getDate()+30);
+    $('dueDate').value=due.toISOString().split('T')[0];
+    $('docNum').value='INV-'+String(Math.floor(Math.random()*900+100));
+    $('mpesaRef').value=$('docNum').value;
+    $('docNotes').value='Thank you for choosing Customer Centred Supplies.\nPayment is due within 30 days of invoice date.\nFor queries: +254 700 000 000 | info@customercentredsupplies.co.ke';
+  }
+  if(items.length===0){addItem();addItem();}
+  liveRender();
+}
+function closeInv(){$('invOverlay').classList.remove('open');document.body.style.overflow=''}
+$('invOverlay').addEventListener('click',e=>{if(e.target===e.currentTarget)closeInv()});
+
+function switchTab(tab){
+  currentTab=tab;
+  $('tabInv').classList.toggle('on',tab==='invoice');
+  $('tabRec').classList.toggle('on',tab==='receipt');
+  $('toolTitle').textContent=tab==='invoice'?'Invoice Generator':'Receipt Generator';
+  $('prevTypeLbl').textContent=tab==='invoice'?'Invoice':'Receipt';
+  $('docNumLbl').textContent=tab==='invoice'?'Invoice #':'Receipt #';
+  $('dueDateLbl').textContent=tab==='invoice'?'Due Date':'Payment Date';
+  const cur=v('docNum');
+  if(tab==='receipt'&&cur.startsWith('INV-'))$('docNum').value=cur.replace('INV-','REC-');
+  if(tab==='invoice'&&cur.startsWith('REC-'))$('docNum').value=cur.replace('REC-','INV-');
+  if(tab==='receipt')$('docStatus').value='paid';
+  liveRender();
+}
+
+/* ITEMS */
+function addItem(){
+  ic++;const id=ic;
+  items.push({id,desc:'',qty:1,price:0});
+  renderItems();calcTotals();
+}
+function removeItem(id){items=items.filter(i=>i.id!==id);renderItems();calcTotals();liveRender()}
+function updItem(id,field,val){
+  const it=items.find(i=>i.id===id);if(!it)return;
+  if(field==='qty'||field==='price')it[field]=parseFloat(val)||0;
+  else it[field]=val;
+  const el=$('iamt_'+id);
+  if(el)el.textContent='KES '+fmt((it.qty||0)*(it.price||0));
+  calcTotals();liveRender();
+}
+function renderItems(){
+  $('itemsWrap').innerHTML=items.map(it=>`
+    <div class="item-row">
+      <input type="text" placeholder="Product / service description" value="${esc(it.desc)}" oninput="updItem(${it.id},'desc',this.value)"/>
+      <input type="number" placeholder="1" value="${it.qty||''}" min="0" step="any" oninput="updItem(${it.id},'qty',this.value)"/>
+      <input type="number" placeholder="0.00" value="${it.price||''}" min="0" step="any" oninput="updItem(${it.id},'price',this.value)"/>
+      <span class="item-amt" id="iamt_${it.id}">KES ${fmt((it.qty||0)*(it.price||0))}</span>
+      <button class="item-del" onclick="removeItem(${it.id})">✕</button>
+    </div>`).join('');
+}
+
+/* TOTALS */
+function calcTotals(){
+  const sub=items.reduce((s,i)=>s+(i.qty||0)*(i.price||0),0);
+  const dp=parseFloat(v('discPct'))||0,vp=parseFloat(v('vatPct'))||0;
+  const disc=sub*(dp/100),after=sub-disc,vat=after*(vp/100),total=after+vat;
+  $('tSub').textContent='KES '+fmt(sub);
+  $('tDisc').textContent='- KES '+fmt(disc);
+  $('tVatLbl').textContent='VAT ('+vp+'%)';
+  $('tVat').textContent='KES '+fmt(vat);
+  $('tTotal').textContent='KES '+fmt(total);
+  return{sub,disc,vat,total,dp,vp,after};
+}
+
+/* M-PESA TOGGLE */
+function toggleMpesa(){
+  const on=$('mpesaEnabled').checked;
+  $('mpesaFields').classList.toggle('show',on);
+  // update label
+  updateMpesaLabel();
+  liveRender();
+}
+function updateMpesaLabel(){
+  const t=v('mpesaType');
+  const labels={paybill:'Paybill Number',till:'Till Number',sendmoney:'Phone Number'};
+  const reflabels={paybill:'Account / Reference No.',till:'(not required)',sendmoney:'Reference / Note'};
+  $('mpesaNumLbl').textContent=labels[t]||'Number';
+  $('mpesaRefLbl').textContent=reflabels[t]||'Reference';
+}
+$('mpesaType').addEventListener('change',updateMpesaLabel);
+
+/* LIVE RENDER */
+function liveRender(){
+  const {sub,disc,vat,total,dp,vp}=calcTotals();
+  const isPaid=v('docStatus')==='paid';
+  const isRec=currentTab==='receipt';
+  const docLbl=isRec?'RECEIPT':'INVOICE';
+  const mpOn=$('mpesaEnabled').checked;
+  const mpNum=v('mpesaNum'),mpType=v('mpesaType'),mpRef=v('mpesaRef')||v('docNum'),mpName=v('mpesaAccName')||'Customer Centred Supplies';
+
+  // Build M-Pesa block
+  let mpBlock='';
+  if(mpOn&&mpNum){
+    let typeLabel='',steps='';
+    if(mpType==='paybill'){
+      typeLabel='Paybill Number';
+      steps=`<span class="doc-mpesa-step-title">HOW TO PAY — M-PESA PAYBILL</span>
+        1. Open M-Pesa on your phone<br/>
+        2. Select <b>Lipa na M-Pesa</b><br/>
+        3. Select <b>Pay Bill</b><br/>
+        4. Business No: <b>${esc(mpNum)}</b><br/>
+        5. Account No: <b>${esc(mpRef)}</b><br/>
+        6. Amount: <b>KES ${fmt(total)}</b><br/>
+        7. Enter M-Pesa PIN &amp; confirm`;
+    } else if(mpType==='till'){
+      typeLabel='Till Number (Buy Goods)';
+      steps=`<span class="doc-mpesa-step-title">HOW TO PAY — BUY GOODS &amp; SERVICES</span>
+        1. Open M-Pesa on your phone<br/>
+        2. Select <b>Lipa na M-Pesa</b><br/>
+        3. Select <b>Buy Goods and Services</b><br/>
+        4. Till No: <b>${esc(mpNum)}</b><br/>
+        5. Amount: <b>KES ${fmt(total)}</b><br/>
+        6. Enter M-Pesa PIN &amp; confirm`;
+    } else {
+      typeLabel='Send Money (Phone)';
+      steps=`<span class="doc-mpesa-step-title">HOW TO PAY — SEND MONEY</span>
+        1. Open M-Pesa on your phone<br/>
+        2. Select <b>Send Money</b><br/>
+        3. Phone No: <b>${esc(mpNum)}</b><br/>
+        4. Amount: <b>KES ${fmt(total)}</b><br/>
+        5. Enter M-Pesa PIN &amp; confirm<br/>
+        6. Use <b>${esc(mpRef)}</b> as your reference`;
+    }
+    mpBlock=`
+      <div class="doc-mpesa">
+        <div class="doc-mpesa-hdr">
+          <div class="doc-mpesa-logo">M</div>
+          <div class="doc-mpesa-title">Pay via Lipa na M-Pesa</div>
+        </div>
+        <div class="doc-mpesa-row"><span>${typeLabel}</span><span style="font-size:15px;font-weight:900;color:#00b140">${esc(mpNum)}</span></div>
+        <div class="doc-mpesa-row"><span>Account Name</span><span>${esc(mpName)}</span></div>
+        ${mpType!=='till'?`<div class="doc-mpesa-row"><span>Reference / Account No.</span><span>${esc(mpRef)}</span></div>`:''}
+        <div class="doc-mpesa-row"><span>Amount to Pay</span><span style="color:#00b140;font-weight:900">KES ${fmt(total)}</span></div>
+        <div class="doc-mpesa-steps">${steps}</div>
+      </div>`;
+  }
+
+  // Build items rows
+  const rows=items.filter(i=>i.desc||i.price).map((i,idx)=>`
+    <tr>
+      <td class="sn">${idx+1}</td>
+      <td>${esc(i.desc)||'—'}</td>
+      <td style="text-align:center">${fmt(i.qty||0)}</td>
+      <td style="text-align:right">KES ${fmt(i.price||0)}</td>
+      <td>KES ${fmt((i.qty||0)*(i.price||0))}</td>
+    </tr>`).join('');
+
+  $('docPreview').innerHTML=`
+    <div class="doc-head">
+      <div>
+        <div class="doc-co-name">Customer Centred Supplies</div>
+        <div class="doc-co-sub">Medical &amp; Hospital Equipment · Kenya</div>
+        <div class="doc-co-addr">
+          Westlands Commercial Centre, 3rd Floor, Westlands, Nairobi, Kenya<br/>
+          Tel: +254 700 000 000 &nbsp;|&nbsp; info@customercentredsupplies.co.ke<br/>
+          PIN: P000000000A &nbsp;|&nbsp; www.customercentredsupplies.co.ke
+        </div>
+      </div>
+      <div class="doc-type-block">
+        <div class="doc-type">${docLbl}</div>
+        <div class="doc-num">No. ${esc(v('docNum'))||'—'}</div>
+        <div class="doc-date">Date: ${fmtDate(v('docDate'))}</div>
+        <div class="doc-date">${isRec?'Payment Date':'Due Date'}: ${fmtDate(v('dueDate'))}</div>
+      </div>
+    </div>
+    <div class="doc-stripe"></div>
+    <div class="doc-body">
+      <div class="doc-parties">
+        <div>
+          <div class="doc-party-lbl">Bill To</div>
+          <div class="doc-party-name">${esc(v('clientName'))||'Client Name'}</div>
+          <div class="doc-party-detail">
+            ${v('clientContact')?esc(v('clientContact'))+'<br/>':''}
+            ${v('clientPhone')?esc(v('clientPhone'))+'<br/>':''}
+            ${v('clientEmail')?esc(v('clientEmail'))+'<br/>':''}
+            ${v('clientAddr')?esc(v('clientAddr')).replace(/\n/g,'<br/>'):''}
+          </div>
+        </div>
+        <div>
+          <div class="doc-party-lbl">Issued By</div>
+          <div class="doc-party-name">Customer Centred Supplies Ltd</div>
+          <div class="doc-party-detail">
+            PIN: P000000000A<br/>
+            Westlands, Nairobi, Kenya<br/>
+            +254 700 000 000
+          </div>
+        </div>
+      </div>
+
+      <table class="doc-table">
+        <thead>
+          <tr>
+            <th>#</th><th>Description</th>
+            <th style="text-align:center">Qty</th>
+            <th style="text-align:right">Unit Price</th>
+            <th style="text-align:right">Amount (KES)</th>
+          </tr>
+        </thead>
+        <tbody>
+          ${rows||'<tr><td colspan="5" style="text-align:center;color:#bbb;padding:20px;font-size:12px">Add items on the left panel to see them here</td></tr>'}
+        </tbody>
+      </table>
+
+      <div class="doc-bot">
+        <div class="doc-notes-side">
+          ${mpBlock}
+          ${v('docNotes')?`<div style="margin-top:${mpOn&&mpNum?'12px':'0'}"><div class="doc-notes-lbl">Notes &amp; Terms</div><div class="doc-notes-txt">${esc(v('docNotes')).replace(/\n/g,'<br/>')}</div></div>`:''}
+        </div>
+        <div class="doc-totals-side">
+          <div class="doc-tot-row"><span>Subtotal</span><span>KES ${fmt(sub)}</span></div>
+          ${dp>0?`<div class="doc-tot-row"><span>Discount (${dp}%)</span><span style="color:#dc2626">- KES ${fmt(disc)}</span></div>`:''}
+          <div class="doc-tot-row"><span>VAT (${vp}%)</span><span>KES ${fmt(vat)}</span></div>
+          <div class="doc-tot-row grand"><span>TOTAL DUE</span><span>KES ${fmt(total)}</span></div>
+          <div class="doc-stamp ${isPaid?'stamp-paid':'stamp-due'}">${isPaid?'✓ PAID':'UNPAID'}</div>
+        </div>
+      </div>
+    </div>
+    <div class="doc-foot">
+      <span>Customer Centred Supplies Ltd · Nairobi, Kenya</span>
+      <span>${docLbl} ${esc(v('docNum'))} · ${new Date().toLocaleDateString('en-KE')}</span>
+      <span>Thank you for your business 🙏</span>
+    </div>`;
+}
+
+/* PRINT */
+function printDoc(){
+  liveRender();
+  const frame=$('printFrame');
+  const html=$('docPreview').innerHTML;
+  frame.style.display='block';
+  frame.onload=()=>{frame.contentWindow.focus();frame.contentWindow.print();setTimeout(()=>{frame.style.display='none'},1200)};
+  frame.srcdoc=`<!DOCTYPE html><html><head><meta charset="UTF-8"/>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500;600&family=Space+Mono:wght@700&display=swap" rel="stylesheet"/>
+  <style>
+    *{box-sizing:border-box;margin:0;padding:0}body{font-family:'DM Sans',sans-serif;background:#fff}
+    .doc-head{background:#0a1628;padding:26px 30px 22px;display:flex;justify-content:space-between;align-items:flex-start;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+    .doc-co-name{font-family:'Playfair Display',serif;font-size:1.25rem;font-weight:900;color:#fff}
+    .doc-co-sub{font-size:10px;color:#f0c96a;letter-spacing:2px;text-transform:uppercase;margin-top:3px}
+    .doc-co-addr{font-size:11px;color:rgba(255,255,255,.4);margin-top:8px;line-height:1.75}
+    .doc-type-block{text-align:right}.doc-type{font-family:'Playfair Display',serif;font-size:2rem;font-weight:900;color:#f0c96a;line-height:1}
+    .doc-num{font-size:12px;color:rgba(255,255,255,.55);margin-top:5px}.doc-date{font-size:11px;color:rgba(255,255,255,.4);margin-top:3px}
+    .doc-stripe{height:4px;background:linear-gradient(90deg,#0d7377,#14a8ae,#c9a84c);-webkit-print-color-adjust:exact;print-color-adjust:exact}
+    .doc-body{padding:22px 30px}
+    .doc-parties{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-bottom:22px}
+    .doc-party-lbl{font-size:9px;font-weight:800;letter-spacing:2px;text-transform:uppercase;color:#0d7377;margin-bottom:7px;padding-bottom:5px;border-bottom:1px solid rgba(13,115,119,.2)}
+    .doc-party-name{font-weight:700;font-size:14px;color:#0a1628;margin-bottom:3px}
+    .doc-party-detail{font-size:11px;color:#666;line-height:1.75}
+    .doc-table{width:100%;border-collapse:collapse;margin-bottom:16px}
+    .doc-table thead tr{background:#0a1628;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+    .doc-table th{padding:9px 11px;font-size:10px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:rgba(255,255,255,.8);text-align:left}
+    .doc-table th:last-child{text-align:right}
+    .doc-table tbody tr{border-bottom:1px solid #f0f0f0}
+    .doc-table tbody tr:nth-child(even){background:#f9fafb;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+    .doc-table td{padding:9px 11px;font-size:12px;color:#0a1628}
+    .doc-table td:last-child{text-align:right;font-weight:600}.doc-table td.sn{color:#999;font-size:11px}
+    .doc-bot{display:flex;justify-content:space-between;align-items:flex-start;gap:20px;flex-wrap:wrap}
+    .doc-mpesa{background:rgba(0,177,64,.05);border:1.5px solid rgba(0,177,64,.2);border-radius:10px;padding:14px 16px;margin-bottom:12px;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+    .doc-mpesa-hdr{display:flex;align-items:center;gap:8px;margin-bottom:9px}
+    .doc-mpesa-logo{width:26px;height:26px;background:#00b140;border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:10px;font-weight:900;color:#fff;font-family:'Space Mono',monospace;flex-shrink:0;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+    .doc-mpesa-title{font-size:12px;font-weight:800;color:#0a1628}
+    .doc-mpesa-row{display:flex;justify-content:space-between;font-size:11px;padding:3px 0;border-bottom:1px solid rgba(0,0,0,.05)}
+    .doc-mpesa-row span:first-child{color:#555}.doc-mpesa-row span:last-child{font-weight:700;color:#0a1628}
+    .doc-mpesa-steps{background:rgba(0,177,64,.05);border-radius:7px;padding:10px;margin-top:9px;font-size:10px;color:#444;line-height:2.1;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+    .doc-mpesa-step-title{font-weight:800;color:#00b140;font-size:10px;letter-spacing:.5px;display:block;margin-bottom:2px}
+    .doc-notes-side{flex:1.3;min-width:180px}.doc-notes-lbl{font-size:9px;font-weight:800;letter-spacing:2px;text-transform:uppercase;color:#0d7377;margin-bottom:6px}
+    .doc-notes-txt{font-size:11px;color:#666;line-height:1.75}
+    .doc-totals-side{min-width:200px}
+    .doc-tot-row{display:flex;justify-content:space-between;font-size:12px;padding:4px 0;color:#555}
+    .doc-tot-row span:last-child{font-weight:600;color:#0a1628}
+    .doc-tot-row.grand{border-top:2px solid #0a1628;margin-top:7px;padding-top:9px;font-weight:800;font-size:15px;color:#0a1628}
+    .doc-tot-row.grand span{color:#0a1628!important}
+    .doc-stamp{display:inline-block;border:3px solid;border-radius:7px;padding:5px 13px;font-size:12px;font-weight:800;letter-spacing:2px;text-transform:uppercase;transform:rotate(-12deg);opacity:.72;margin-top:14px;width:fit-content;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+    .stamp-paid{border-color:#16a34a;color:#16a34a}.stamp-due{border-color:#dc2626;color:#dc2626}
+    .doc-foot{background:#f9fafb;border-top:1px solid #eee;padding:12px 30px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;font-size:10px;color:#aaa;margin-top:18px;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+    @page{margin:0;size:A4}
+  </style>
+  </head><body>${html}</body></html>`;
+}
+
+/* INIT */
+document.addEventListener('DOMContentLoaded',()=>{
+  const today=new Date().toISOString().split('T')[0];
+  $('docDate').value=today;
+  const due=new Date();due.setDate(due.getDate()+30);
+  $('dueDate').value=due.toISOString().split('T')[0];
+});
+</script>
+</body>
+</html>
